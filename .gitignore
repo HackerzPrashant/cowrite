@@ -1,0 +1,13 @@
+data/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+node_modules/
+dist/
+.venv/
+.env
+*.parquet
+*.npy
+*.npz
+*.pt
+.DS_Store

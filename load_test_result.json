@@ -1,0 +1,15 @@
+{
+  "people": 200,
+  "documents": 20,
+  "seconds": 20,
+  "edits_sent": 8159,
+  "edits_per_second": 408,
+  "edits_delivered": 73431,
+  "people_with_missing_or_repeated_edits": 0,
+  "delay_ms": {
+    "median": 1.4,
+    "p95": 1.8,
+    "p99": 2.4,
+    "max": 7.3
+  }
+}
